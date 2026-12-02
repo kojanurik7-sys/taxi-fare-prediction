@@ -54,8 +54,33 @@
 
 
 
-- [Activity: сапар құнын болжау](docs/analysis/activity-predict-fare.png)
+* [Activity: сапар құнын болжау](docs/analysis/activity-predict-fare.png)
+* [Sequence: сапар құнын болжау](docs/analysis/sequence-predict-fare.png)
 
-- [Sequence: сапар құнын болжау](docs/analysis/sequence-predict-fare.png)
-- 
+# UI wireframes — Taxi Fare Prediction
+
+## Экрандар мен сәйкестік
+
+|Экран|Талап|Кесте / бағандар|
+|-|-|-|
+|01 Login|Т1|users: full\_name, role (кіру деректері демонстрациялық макет)|
+|02 Home|Т2|trips, predictions: соңғы сапар/болжамға сілтеме|
+|03 Trip Form|Т3|trips: passenger\_id, vehicle\_id, tariff\_id, origin, destination, distance\_km, duration\_min, requested\_at|
+|04 Prediction Result|Т4|predictions: predicted\_fare, model\_version, predicted\_at|
+|05 Trip History|Т5|trips + users + predictions|
+|06 Profile|Т6|users: user\_id, full\_name, role|
+
+## Түстер палитрасы
+
+|Түс|Қолданылуы|
+|-|-|
+|#20324A|Негізгі тақырып/жоғарғы панель|
+|#3B82F6|Негізгі әрекет батырмалары|
+|#EAF1FA|Екінші деңгейлі панельдер|
+|#667085|Қосымша мәтін|
+|#FFFFFF|Негізгі фон|
+
+`schema.sql` кестелерінде status бағаны жоқ, сондықтан статус түстері қолданылмайды.
+
+
 
